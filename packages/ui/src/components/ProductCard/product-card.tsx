@@ -1,8 +1,12 @@
+function formatPrice(price: number) {
+    return `£${price.toFixed(2)}`;
+}
+
 export const ProductCard = ({ price }: { price: number }) => {
     return (
         <div>
             <span>
-                £{price.toFixed(2)}
+                {formatPrice(price)}
             </span>
         </div>
     );
