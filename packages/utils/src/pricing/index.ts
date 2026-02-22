@@ -3,5 +3,5 @@ export function calculateTax(amount: number) {
 }
 
 export function calculateTotal(amount: number) {
-    return amount + amount * 0.2;
+    return amount + calculateTax(amount);
 }
