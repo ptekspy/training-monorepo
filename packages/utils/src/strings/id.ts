@@ -1,3 +1,3 @@
-export function normalizeId(id: any) {
+export function normalizeId(id: string | number) {
     return String(id);
 }
